@@ -1,0 +1,17 @@
+# Compiled binaries (no extension on Linux/macOS)
+arrays
+linked_list
+stack
+queue
+bst
+sorting
+
+# Windows binaries and object files
+*.exe
+*.o
+*.out
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
